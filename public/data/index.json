@@ -1,13 +1,13 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-11-21T12:42:39.259Z",
+  "generatedAt": "2026-11-22T12:38:36.591Z",
   "meta": {
     "ogSupply": 938,
     "ogAtMintWallet": 491,
     "ogMovedFromMintWallet": 447,
-    "resolvedIdentities": 804,
-    "signedCount": 269,
-    "signedHodl": 139,
+    "resolvedIdentities": 803,
+    "signedCount": 270,
+    "signedHodl": 140,
     "signedSold": 117,
     "signedMoved": 13,
     "identityScanMaxFid": 22000,
@@ -3596,6 +3596,33 @@
         "ogToken": "https://opensea.io/assets/zora/0xe03ef4b9db1a47464de84fb476f9baf493b3e886/444",
         "pledgeToken": "https://basescan.org/nft/0x4ecfEd276c566AeB49Da1f3A888E8Dbb7263028D/5283",
         "farcasterProfile": "https://farcaster.xyz/dylanb.eth"
+      }
+    },
+    {
+      "fid": 5289,
+      "username": "joshmiller",
+      "displayName": "Joshua Miller",
+      "pfpUrl": null,
+      "ogTokenId": 445,
+      "mintWallet": "0xdF5dEd7e970085e9531EF434A2449fA2e436c415",
+      "currentOwner": "0xdF5dEd7e970085e9531EF434A2449fA2e436c415",
+      "custodyAddress": "0x301e4998F3AdaD41D7dADFBA236923FFc796edC8",
+      "accountWallets": [
+        "0xdF5dEd7e970085e9531EF434A2449fA2e436c415",
+        "0x301e4998F3AdaD41D7dADFBA236923FFc796edC8",
+        "0x3705919544A3c8A559C4EA52A0Da4bB3db12e488",
+        "0xec28bEb3D70443c29B998f2766a9c4288768e8E7"
+      ],
+      "ownershipStatus": "HODL",
+      "ownershipBasis": "mint_wallet",
+      "marketplaceEvidence": null,
+      "matchedAddress": "0xdF5dEd7e970085e9531EF434A2449fA2e436c415",
+      "matchType": "verified",
+      "voteOwner": "0x3705919544A3c8A559C4EA52A0Da4bB3db12e488",
+      "proofs": {
+        "ogToken": "https://opensea.io/assets/zora/0xe03ef4b9db1a47464de84fb476f9baf493b3e886/445",
+        "pledgeToken": "https://basescan.org/nft/0x4ecfEd276c566AeB49Da1f3A888E8Dbb7263028D/5289",
+        "farcasterProfile": "https://farcaster.xyz/joshmiller"
       }
     },
     {
