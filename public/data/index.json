@@ -1,13 +1,13 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-11-24T14:55:52.168Z",
+  "generatedAt": "2026-11-26T13:56:58.125Z",
   "meta": {
     "ogSupply": 938,
     "ogAtMintWallet": 491,
     "ogMovedFromMintWallet": 447,
     "resolvedIdentities": 803,
-    "signedCount": 271,
-    "signedHodl": 140,
+    "signedCount": 272,
+    "signedHodl": 141,
     "signedSold": 118,
     "signedMoved": 13,
     "identityScanMaxFid": 22000,
@@ -3727,6 +3727,32 @@
       }
     },
     {
+      "fid": 5448,
+      "username": "cmlad.eth",
+      "displayName": "Chris",
+      "pfpUrl": null,
+      "ogTokenId": 450,
+      "mintWallet": "0x9c928C1b01339ebfaf45D400F793989B60B6331E",
+      "currentOwner": "0x9c928C1b01339ebfaf45D400F793989B60B6331E",
+      "custodyAddress": "0x61d00AD76068F8D4740c358C8C03aAEb510b590D",
+      "accountWallets": [
+        "0x9c928C1b01339ebfaf45D400F793989B60B6331E",
+        "0x61d00AD76068F8D4740c358C8C03aAEb510b590D",
+        "0x07C67643dC70C0bf4a63538574b33a950aA4A7eD"
+      ],
+      "ownershipStatus": "HODL",
+      "ownershipBasis": "mint_wallet",
+      "marketplaceEvidence": null,
+      "matchedAddress": "0x9c928C1b01339ebfaf45D400F793989B60B6331E",
+      "matchType": "verified",
+      "voteOwner": "0x07C67643dC70C0bf4a63538574b33a950aA4A7eD",
+      "proofs": {
+        "ogToken": "https://opensea.io/assets/zora/0xe03ef4b9db1a47464de84fb476f9baf493b3e886/450",
+        "pledgeToken": "https://basescan.org/nft/0x4ecfEd276c566AeB49Da1f3A888E8Dbb7263028D/5448",
+        "farcasterProfile": "https://farcaster.xyz/cmlad.eth"
+      }
+    },
+    {
       "fid": 5486,
       "username": "deeze",
       "displayName": "Deeze🎩",
@@ -5255,7 +5281,7 @@
       "fid": 10810,
       "username": "gami",
       "displayName": "Gami",
-      "pfpUrl": "https://imagedelivery.net/BXluQx4ige9GuW0Ia56BHw/05eadc21-5a27-42bf-2e2f-a4211cc07900/original",
+      "pfpUrl": "https://imagedelivery.net/BXluQx4ige9GuW0Ia56BHw/4b497951-7cb7-4da2-767d-4014b1e8be00/original",
       "ogTokenId": 632,
       "mintWallet": "0x387a161C6b25aA854100aBaED39274e51aaffffd",
       "currentOwner": "0x1362cEE4Ecff5bC89f53Ed4E7542644BF64b4B07",
