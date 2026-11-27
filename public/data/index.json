@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-11-26T13:56:58.125Z",
+  "generatedAt": "2026-11-27T13:55:28.239Z",
   "meta": {
     "ogSupply": 938,
     "ogAtMintWallet": 491,
@@ -8115,7 +8115,6 @@
         "0xc9D18042BaAbe51d38297D1f3520cFbEF0C83C32",
         "0xDE0c0AC846a80E52A7825eD4b304Ef3283A36B1a",
         "0xeacaE185609f2f6aCDd62f208d83bFb3905984BC",
-        "0x934B510D4C9103E6a87AEf13b816fb080286D649",
         "0xFF4F5d32DEC131Bb31D7f06d0321dDeBCd993287"
       ],
       "ownershipStatus": "HODL",
