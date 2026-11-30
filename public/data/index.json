@@ -1,13 +1,13 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-11-29T13:28:48.462Z",
+  "generatedAt": "2026-11-30T15:33:34.455Z",
   "meta": {
     "ogSupply": 938,
-    "ogAtMintWallet": 491,
-    "ogMovedFromMintWallet": 447,
+    "ogAtMintWallet": 490,
+    "ogMovedFromMintWallet": 448,
     "resolvedIdentities": 802,
-    "signedCount": 271,
-    "signedHodl": 140,
+    "signedCount": 270,
+    "signedHodl": 139,
     "signedSold": 118,
     "signedMoved": 13,
     "identityScanMaxFid": 22000,
@@ -6003,33 +6003,6 @@
       }
     },
     {
-      "fid": 13089,
-      "username": "arjantupan",
-      "displayName": "Arjan | TPG - That Poetry Guy",
-      "pfpUrl": "https://imagedelivery.net/BXluQx4ige9GuW0Ia56BHw/5bbed038-6d73-4e55-3b87-31eca10a7a00/original",
-      "ogTokenId": 694,
-      "mintWallet": "0xB31Faa5c1D581C70F4b6ed095c944936cBd2a357",
-      "currentOwner": "0xB31Faa5c1D581C70F4b6ed095c944936cBd2a357",
-      "custodyAddress": "0x66BEEB67C21dAB2d15DEa8E506012083461Fa71C",
-      "accountWallets": [
-        "0xB31Faa5c1D581C70F4b6ed095c944936cBd2a357",
-        "0x66BEEB67C21dAB2d15DEa8E506012083461Fa71C",
-        "0xBe3cA5F8fC1202b51beD7c57228DFe5749014c10",
-        "0x4a90F5A9401158a70F5F307aa13fF0B0E62c7B51"
-      ],
-      "ownershipStatus": "HODL",
-      "ownershipBasis": "mint_wallet",
-      "marketplaceEvidence": null,
-      "matchedAddress": "0xB31Faa5c1D581C70F4b6ed095c944936cBd2a357",
-      "matchType": "verified",
-      "voteOwner": "0x4a90F5A9401158a70F5F307aa13fF0B0E62c7B51",
-      "proofs": {
-        "ogToken": "https://opensea.io/assets/zora/0xe03ef4b9db1a47464de84fb476f9baf493b3e886/694",
-        "pledgeToken": "https://basescan.org/nft/0x4ecfEd276c566AeB49Da1f3A888E8Dbb7263028D/13089",
-        "farcasterProfile": "https://farcaster.xyz/arjantupan"
-      }
-    },
-    {
       "fid": 643,
       "username": "jkg.eth",
       "displayName": "jon",
@@ -6777,7 +6750,7 @@
       "pfpUrl": null,
       "ogTokenId": 767,
       "mintWallet": "0xDA5fdF2BBE115EBE103EF7C5d9BF2FcaD5816Ef9",
-      "currentOwner": "0x8C4Fd873F04A366C5be844ae9A4ADe94D8De2160",
+      "currentOwner": "0xbacE13D5884e08ED18334b98a902CC3118B036c6",
       "custodyAddress": "0x4300406feC2CfcF83c472942aE76B7DC0345f141",
       "accountWallets": [
         "0xDA5fdF2BBE115EBE103EF7C5d9BF2FcaD5816Ef9",
@@ -8021,7 +7994,7 @@
       "pfpUrl": "https://imagedelivery.net/BXluQx4ige9GuW0Ia56BHw/828fc617-2392-449b-5e55-c47581fd5800/original",
       "ogTokenId": 883,
       "mintWallet": "0xb04B426e752240E2e8CfA798FFaD9632f015F841",
-      "currentOwner": "0x5255ba61AA23d11859D219771201Fc8A85c8e9e9",
+      "currentOwner": "0xa16d963E534dF069cB1EF04dD9b11a9eEA8d5c19",
       "custodyAddress": "0x9840fF660a2B6D7117A584451B30517B2053f247",
       "accountWallets": [
         "0xb04B426e752240E2e8CfA798FFaD9632f015F841",
