@@ -1,14 +1,14 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-01T22:43:20.785Z",
+  "generatedAt": "2026-12-03T03:53:53.070Z",
   "meta": {
     "ogSupply": 938,
     "ogAtMintWallet": 490,
     "ogMovedFromMintWallet": 448,
     "resolvedIdentities": 802,
-    "signedCount": 270,
+    "signedCount": 271,
     "signedHodl": 139,
-    "signedSold": 118,
+    "signedSold": 119,
     "signedMoved": 13,
     "identityScanMaxFid": 22000,
     "complete": false,
@@ -5281,7 +5281,7 @@
       "fid": 10810,
       "username": "gami",
       "displayName": "Gami",
-      "pfpUrl": "https://imagedelivery.net/BXluQx4ige9GuW0Ia56BHw/36a2e36d-674e-4d5b-fd3d-50223f82b300/original",
+      "pfpUrl": "https://imagedelivery.net/BXluQx4ige9GuW0Ia56BHw/e9482963-6425-40de-8488-97b2fde25a00/original",
       "ogTokenId": 632,
       "mintWallet": "0x387a161C6b25aA854100aBaED39274e51aaffffd",
       "currentOwner": "0x1362cEE4Ecff5bC89f53Ed4E7542644BF64b4B07",
@@ -7409,6 +7409,39 @@
         "ogToken": "https://opensea.io/assets/zora/0xe03ef4b9db1a47464de84fb476f9baf493b3e886/820",
         "pledgeToken": "https://basescan.org/nft/0x4ecfEd276c566AeB49Da1f3A888E8Dbb7263028D/17425",
         "farcasterProfile": "https://farcaster.xyz/121020.eth"
+      }
+    },
+    {
+      "fid": 17834,
+      "username": "asgar",
+      "displayName": "Asgar",
+      "pfpUrl": "https://imagedelivery.net/BXluQx4ige9GuW0Ia56BHw/651a9eeb-7bdc-455c-d16f-9b706ed6da00/original",
+      "ogTokenId": 823,
+      "mintWallet": "0x526911Af218a2B380888E9686149b8D0D2a6E94c",
+      "currentOwner": "0x0aC60a82F333D41586EdE6CcA2e2C475cF10D206",
+      "custodyAddress": "0x2d4867e4045DF433fb9F681877145E93F0092Bd7",
+      "accountWallets": [
+        "0x526911Af218a2B380888E9686149b8D0D2a6E94c",
+        "0x2d4867e4045DF433fb9F681877145E93F0092Bd7",
+        "0xc0d43008ED55D02df26cC3A8F3df5B100aD8f99B"
+      ],
+      "ownershipStatus": "SOLD",
+      "ownershipBasis": "external_wallet",
+      "marketplaceEvidence": {
+        "marketplace": "Seaport",
+        "protocol": "SEAPORT",
+        "transactionHash": "0xcc412d4a590ff17115828508bb04dbefdb15d2709030bdc735b1610f8d4ebbc7",
+        "contract": "0x00000000000000adc04c56bf30ac9d3c0aaf14dc",
+        "orderHash": "0xacd6367c2a716ae053dc6c138788cfe878f9bdf2600c444a911ec2d8511ca019",
+        "proofUrl": "https://explorer.zora.energy/tx/0xcc412d4a590ff17115828508bb04dbefdb15d2709030bdc735b1610f8d4ebbc7"
+      },
+      "matchedAddress": "0x526911Af218a2B380888E9686149b8D0D2a6E94c",
+      "matchType": "verified",
+      "voteOwner": "0xc0d43008ED55D02df26cC3A8F3df5B100aD8f99B",
+      "proofs": {
+        "ogToken": "https://opensea.io/assets/zora/0xe03ef4b9db1a47464de84fb476f9baf493b3e886/823",
+        "pledgeToken": "https://basescan.org/nft/0x4ecfEd276c566AeB49Da1f3A888E8Dbb7263028D/17834",
+        "farcasterProfile": "https://farcaster.xyz/asgar"
       }
     },
     {
