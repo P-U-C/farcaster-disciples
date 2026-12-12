@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-11T20:58:09.646Z",
+  "generatedAt": "2026-12-12T19:43:29.267Z",
   "meta": {
     "ogSupply": 938,
     "ogAtMintWallet": 490,
@@ -3453,8 +3453,8 @@
       "accountWallets": [
         "0xfa922ce609FeD47950E3f48662C9651d42ada194",
         "0xb6452061188BF3F456aAbfa46B648773779E6961",
-        "0x252de63173A1258537f86d9F128361065A2C3f12",
-        "0x39D4d223604F082a2843AcBa4daEef9B376b7BBC"
+        "0x39D4d223604F082a2843AcBa4daEef9B376b7BBC",
+        "0x252de63173A1258537f86d9F128361065A2C3f12"
       ],
       "ownershipStatus": "SOLD",
       "ownershipBasis": "external_wallet",
