@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-12T19:43:29.267Z",
+  "generatedAt": "2026-12-13T19:10:10.084Z",
   "meta": {
     "ogSupply": 938,
     "ogAtMintWallet": 490,
@@ -4133,7 +4133,7 @@
       "pfpUrl": "https://imagedelivery.net/BXluQx4ige9GuW0Ia56BHw/f8d1e87a-30c0-493f-65be-e0c7d6e67800/original",
       "ogTokenId": 497,
       "mintWallet": "0x3eE75b599c076193b81885Ca1838e560d268aAD1",
-      "currentOwner": "0xf26d75b2Fc048F1F6C793aE9F939Fa0946a0E104",
+      "currentOwner": "0x1580bD72153a0d87A0d3D6560d6bE11D9C8733e5",
       "custodyAddress": "0x10E566Ae27D6D22801F8FD43c1a619C8417Da1DE",
       "accountWallets": [
         "0x3eE75b599c076193b81885Ca1838e560d268aAD1",
