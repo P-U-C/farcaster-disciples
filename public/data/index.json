@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-14T20:58:40.907Z",
+  "generatedAt": "2026-12-16T00:26:33.527Z",
   "meta": {
     "ogSupply": 938,
     "ogAtMintWallet": 490,
@@ -3387,7 +3387,7 @@
     {
       "fid": 4612,
       "username": "swabbie.eth",
-      "displayName": "sean",
+      "displayName": "Sean Hart",
       "pfpUrl": "https://imagedelivery.net/BXluQx4ige9GuW0Ia56BHw/33886322-a1db-4fd9-d32c-119548f8ad00/original",
       "ogTokenId": 401,
       "mintWallet": "0x91dF5Ac731273C424486e05ab8aa538080b8b8c1",
@@ -3859,9 +3859,6 @@
       "accountWallets": [
         "0x5C8F77BE6639CBd5B669e409c610926Cc4E0E6Ae",
         "0x214573F904759874C9C2e4903b1cbd0bB5821e1D",
-        "0xb598DdA15cF68D6A9f3501AAa27aFA98B7f52221",
-        "0x3f965F2312d5C0D9eA44b5232f96e575e4813b44",
-        "0x0F5f6aFDEFED32e1A62dAd557826889cd47B1Ecd",
         "0x307f9cC8650862E0815Adf833B9125F4e0ed4055"
       ],
       "ownershipStatus": "SOLD",
@@ -5281,7 +5278,7 @@
       "fid": 10810,
       "username": "gami",
       "displayName": "Gami",
-      "pfpUrl": "https://imagedelivery.net/BXluQx4ige9GuW0Ia56BHw/e9482963-6425-40de-8488-97b2fde25a00/original",
+      "pfpUrl": "https://imagedelivery.net/BXluQx4ige9GuW0Ia56BHw/7df6a4f2-7282-4bad-5a56-fa6fd951c900/original",
       "ogTokenId": 632,
       "mintWallet": "0x387a161C6b25aA854100aBaED39274e51aaffffd",
       "currentOwner": "0x1362cEE4Ecff5bC89f53Ed4E7542644BF64b4B07",
