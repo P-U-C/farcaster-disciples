@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-21T11:53:40.157Z",
+  "generatedAt": "2026-12-22T11:40:58.175Z",
   "meta": {
     "ogSupply": 938,
     "ogAtMintWallet": 490,
@@ -3387,7 +3387,7 @@
     {
       "fid": 4612,
       "username": "swabbie.eth",
-      "displayName": "Sean Hart",
+      "displayName": "sean",
       "pfpUrl": "https://imagedelivery.net/BXluQx4ige9GuW0Ia56BHw/33886322-a1db-4fd9-d32c-119548f8ad00/original",
       "ogTokenId": 401,
       "mintWallet": "0x91dF5Ac731273C424486e05ab8aa538080b8b8c1",
