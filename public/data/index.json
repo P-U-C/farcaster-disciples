@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-23T11:32:17.769Z",
+  "generatedAt": "2026-12-24T11:33:58.573Z",
   "meta": {
     "ogSupply": 938,
     "ogAtMintWallet": 490,
@@ -4096,7 +4096,7 @@
       "pfpUrl": "https://imagedelivery.net/BXluQx4ige9GuW0Ia56BHw/93c6223a-2df9-4411-7750-c9fb21cfa400/original",
       "ogTokenId": 493,
       "mintWallet": "0x0Fc0F78fc939606db65F5BBF2F3715262C0b2F6E",
-      "currentOwner": "0xc7f91e6650Fe21791B1f8af864eD019B6853294E",
+      "currentOwner": "0x2Ee4c45af89774c76A8a73178C281089A8771A00",
       "custodyAddress": "0xed72f19B0c513F7eDA74eDb436cf327599fc8DA5",
       "accountWallets": [
         "0x0Fc0F78fc939606db65F5BBF2F3715262C0b2F6E",
@@ -5278,7 +5278,7 @@
       "fid": 10810,
       "username": "gami",
       "displayName": "Gami",
-      "pfpUrl": "https://imagedelivery.net/BXluQx4ige9GuW0Ia56BHw/7df6a4f2-7282-4bad-5a56-fa6fd951c900/original",
+      "pfpUrl": "https://imagedelivery.net/BXluQx4ige9GuW0Ia56BHw/2ab2f33b-563a-48ba-fdfb-f7f5bb800800/original",
       "ogTokenId": 632,
       "mintWallet": "0x387a161C6b25aA854100aBaED39274e51aaffffd",
       "currentOwner": "0x1362cEE4Ecff5bC89f53Ed4E7542644BF64b4B07",
